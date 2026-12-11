@@ -18,6 +18,7 @@ Coleção de exercícios de recursão e estruturas de dados, parte do currículo
 | `7_Lista` | Lista encadeada (Linked List) implementada do zero | `listaEnode.js` | ✅ 18 testes |
 | `8_Hash` | HashMap com redimensionamento automático | `hashMap.js` | ✅ 17 testes |
 | `9_BinaryTree` | Árvore Binária de Busca balanceada | `binaryTree.js` | ✅ 23 testes |
+| `10_CavaloXadrez` | Knight's Travails — BFS em grafo implícito (tabuleiro 8x8) | `cavaloXadrez.js` | ✅ 13 testes |
 
 ## 🧪 Rodando os testes
 
@@ -45,3 +46,4 @@ node 9_BinaryTree/mainTest.js
 - **Lista encadeada**: inserção/remoção por índice com tratamento de erro (`RangeError`)
 - **HashMap**: redimensionamento automático ao ultrapassar fator de carga de 75%
 - **Árvore Binária de Busca**: construção balanceada, as 4 travessias clássicas (nível, pré-ordem, pós-ordem, em ordem), cálculo de altura/profundidade e rebalanceamento
+- **Knight's Travails**: tabuleiro representado como grafo implícito (sem estrutura fixa), busca em largura (BFS) com rastreamento de origem para reconstrução do caminho mais curto, e validação de entrada com mensagens de erro específicas
